@@ -6,3 +6,7 @@
 [阮一峰ES6](http://es6.ruanyifeng.com/#docs/let)\
 [程序员-慕课网](https://www.imooc.com/)\
 [腾讯课堂](https://ke.qq.com/)
+## 工具
+[代码格式化](http://www.bejson.com/)\
+[代码格式化2](http://tool.oschina.net/jscompress/)\
+[西西软件园](https://www.cr173.com/)\
