@@ -1,5 +1,6 @@
 ## 服务器
-[VULTR](https://www.vultr.com/)\
+[VULTR](https://www.vultr.com/)\ wa1021611872@gmail.com Wa****05**
+[新加坡域名](https://sg.godaddy.com/zh)\
 [花生壳](https://b.oray.com/)  wangzibg24  wa****01
 ## 教程
 [菜鸟教程](http://www.runoob.com/)\
