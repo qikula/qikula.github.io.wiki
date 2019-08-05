@@ -1,0 +1,8 @@
+## 服务器
+[VULTR](https://www.vultr.com/)\
+[花生壳](https://b.oray.com/)  wangzibg24  wa****01
+## 教程
+[菜鸟教程](http://www.runoob.com/)\
+[阮一峰ES6](http://es6.ruanyifeng.com/#docs/let)\
+[程序员-慕课网](https://www.imooc.com/)\
+[腾讯课堂](https://ke.qq.com/)
