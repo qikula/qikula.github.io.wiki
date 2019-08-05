@@ -8,7 +8,7 @@
 [腾讯课堂](https://ke.qq.com/)
 ## 工具
 [代码格式化](http://www.bejson.com/)\
-[代码格式化2](http://tool.oschina.net/jscompress/)\
+[代码格式化2](http://tool.oschina.net/jscompress/)
 ## 系统
 [西西软件园](https://www.cr173.com/)\
-[window10纯净版 MSDN](https://msdn.itellyou.cn/)\
+[window10纯净版 MSDN](https://msdn.itellyou.cn/)
