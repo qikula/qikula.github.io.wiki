@@ -3,7 +3,7 @@
 [新加坡域名](https://sg.godaddy.com/zh)\
 [花生壳](https://b.oray.com/)  wangzibg24  wa****01
 ## 网盘
-[蓝奏云](https://www.lanzou.com/) 账号133****2935 wa**ao\
+[蓝奏云](https://www.lanzou.com/) 账号133****2935 wa***o
 ## 教程
 [菜鸟教程](http://www.runoob.com/)\
 [阮一峰ES6](http://es6.ruanyifeng.com/#docs/let)\
