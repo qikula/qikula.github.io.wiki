@@ -21,7 +21,9 @@
  加密       : rc4-md5\
  协议       : auth_sha1_v4_compatible\
  混淆       : plain
-
+<br/>
+**C++进程管道 实现类似OBS插件**
+<br/>
 sd360123   qq7777
 
 博人传   东京电视台TokyoTV周四 18:25  &debug=flv
