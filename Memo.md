@@ -15,11 +15,11 @@
 
  ShadowsocksR账号 配置信息：
 
- I  P       : 108.61.158.178
- 端口       : 6666
- 密码       : wangao01
- 加密       : rc4-md5
- 协议       : auth_sha1_v4_compatible
+ I  P       : 108.61.158.178\
+ 端口       : 6666\
+ 密码       : wangao01\
+ 加密       : rc4-md5\
+ 协议       : auth_sha1_v4_compatible\
  混淆       : plain
 
 sd360123   qq7777
@@ -76,8 +76,8 @@ http://wallpaperscraft.com/catalog/anime/2560x1080/page11
 
 IPTV 密码
 
-王子饼干	
-wangao19960522
+王子饼干	\
+wangao1*****22
 
 
 任天堂ID 用NET ID登录 
@@ -229,7 +229,7 @@ Nyaa
 
 
 
-https://www.javascriptcn.com/read-32094.html   谷歌视频策略
+https://www.javascriptcn.com/read-32094.html   谷歌浏览器视频策略
 
 
 
