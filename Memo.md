@@ -17,7 +17,7 @@
 
  I  P       : 108.61.158.178\
  端口       : 6666\
- 密码       : wangao01\
+ 密码       : wa****01\
  加密       : rc4-md5\
  协议       : auth_sha1_v4_compatible\
  混淆       : plain
