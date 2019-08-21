@@ -1,4 +1,7 @@
 ## 个人盘
+
+http://pan.qikula.me/oneindex/?/admin/ 管理
+
 https://t.odmail.cn/
 
 im_gzug1z@t.odmail.cn
