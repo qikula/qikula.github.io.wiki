@@ -1,3 +1,5 @@
+##  CDN格式：
+https://cdn.jsdelivr.net/gh/prince3661/age23@9/style.css
 ##  带圈的数字：
 ①②③④⑤⑥⑦⑧⑨
 ##  ShadowsocksR账号 配置信息：
