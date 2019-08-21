@@ -1,3 +1,11 @@
+## 个人盘
+https://t.odmail.cn/
+
+im_gzug1z@t.odmail.cn
+
+hwihAFPVXO05[!hxeS340=^
+
+
 ##  CDN格式：
 https://cdn.jsdelivr.net/gh/prince3661/age23@9/style.css
 ##  带圈的数字：
