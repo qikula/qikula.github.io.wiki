@@ -32,6 +32,8 @@ sd360123   qq7777
 
 柯南     日本电视台，読売テレビ（读卖电视台）周六 17:00
 
+http://m.dilidili.name/watch3/80373/
+http://www.vodxc.com/DM/53550/53550-1-119.html
 
 龙珠微云密码  f5gnps     https://share.weiyun.com/5jzdiSX
 
