@@ -1,3 +1,6 @@
+## .htaccess 教学
+https://cloud.tencent.com/developer/article/1348412
+
 ## 个人盘
 
 http://pan.qikula.me/oneindex/?/admin/ 管理
