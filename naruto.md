@@ -5,4 +5,9 @@
 [简繁体转换](http://www.hao123.com/haoserver/jianfanzh.htm)\
 [JSON格式化](https://www.json.cn/)\
 [免费图床](https://www.z4a.net/)
-
+## 免费广告CDN
+http://www.123ku.com/?m=vod-detail-id-14605.html \
+http://www.kubozy.net/?m=vod-detail-id-13550.html \
+http://www.mahuazy.net/?m=vod-detail-id-8477.html \
+https://www.subo8988.com/?m=vod-detail-id-24812.html \
+http://maoyan123.com/?m=vod-detail-id-4486.html
