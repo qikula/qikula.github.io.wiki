@@ -59,7 +59,7 @@ QJNXR-YD97Q-K7WH4-RYWQ8-6MT6Y     本机
 
 ## FFmpeg常用命令 
 
-ffmpeg -i D:a.mkv -c:v copy -c:a copy D:b.mp4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//简单格式转换
+ffmpeg -i a.mkv -c:v copy -c:a copy b.mp4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//简单格式转换
 
 ffmpeg -i input.avi -s 640x480 output.avi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//更改视频分辨率，也可以输入原分辨率压视频
 
