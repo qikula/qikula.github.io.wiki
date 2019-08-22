@@ -3,14 +3,15 @@ https://cloud.tencent.com/developer/article/1348412
 
 ## 个人盘
 
-http://pan.qikula.me/oneindex/?/admin/ 管理
+qikula@odevip.com \
+qikula2@odevip.com 
+
+
+http://cloud.qikula.me/oneindex/?/admin/ 管理
 
 https://t.odmail.cn/
 
 im_gzug1z@t.odmail.cn
-
-hwihAFPVXO05[!hxeS340=^
-
 
 ##  CDN格式：
 https://cdn.jsdelivr.net/gh/prince3661/age23@9/style.css
