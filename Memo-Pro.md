@@ -6,6 +6,7 @@ https://cloud.tencent.com/developer/article/1348412
 qikula@odevip.com \
 qikula2@odevip.com 
 
+https://portal.partner.microsoftonline.cn 
 
 http://cloud.qikula.me/oneindex/?/admin/ 管理
 
