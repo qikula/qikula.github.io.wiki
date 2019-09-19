@@ -1,3 +1,9 @@
+## qq机器人酷Q 教学
+https://blog.csdn.net/valada/article/details/79909242 \
+https://blog.csdn.net/qq_33591903/article/details/94742200 \
+https://www.zhihu.com/question/55241147 \
+https://cqp.cc/forum.php
+
 ## .htaccess 教学
 https://cloud.tencent.com/developer/article/1348412
 
