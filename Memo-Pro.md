@@ -75,6 +75,8 @@ ffmpeg -i input.mp4 -c:v libx265 -c:a copy output.mp4&nbsp;&nbsp;&nbsp;&nbsp;&nb
 ffmpeg -i a.mkv -c:v libx265 -c:a copy b.mkv
 
 -vf subtitles=glw.srt&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;加载字幕参数
+
+ffmpeg -i output.mkv -an -vn -scodec copy sub3.ass 提取字幕文件
   
 ffmpeg -i src01.avi %3d.jpg&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//视频转帧
 
