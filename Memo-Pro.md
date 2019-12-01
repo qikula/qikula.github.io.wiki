@@ -74,6 +74,8 @@ ffmpeg -i input.avi -s 640x480 output.avi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//更改�
 ffmpeg -i input.mp4 -c:v libx265 -c:a copy output.mp4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//x264转x265高压\
 ffmpeg -i a.mkv -c:v libx265 -c:a copy b.mkv
 
+ffmpeg -y -i a.mkv -vf "ass=zimu.ass" b.mp4
+
 -vf subtitles=glw.srt&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;加载字幕参数
 
 ffmpeg -i output.mkv -an -vn -scodec copy sub3.ass 提取字幕文件
