@@ -4,22 +4,13 @@ https://blog.csdn.net/qq_33591903/article/details/94742200 \
 https://www.zhihu.com/question/55241147 \
 https://cqp.cc/forum.php
 
-## .htaccess 教学
-https://cloud.tencent.com/developer/article/1348412 \
+## .htaccess 教学 
+https://cloud.ten防屏蔽cent.com/developer/article/1348412
+## 图片处理
+https://www.cnblogs.com/toumingbai/p/8298289.html  //带哥尝试ffmpeg压缩图片 \
+https://tinypng.com/    //压缩图片网站 \
+https://www.gaitubao.com/  //国内的 --不知道能挺多久 
 
-
-## 个人盘
-
-qikula@odevip.com \
-qikula2@odevip.com 
-
-https://portal.partner.microsoftonline.cn 
-
-http://cloud.qikula.me/oneindex/?/admin/ 管理
-
-https://t.odmail.cn/
-
-im_gzug1z@t.odmail.cn
 
 ##  CDN格式：
 https://cdn.jsdelivr.net/gh/prince3661/age23@9/style.css
