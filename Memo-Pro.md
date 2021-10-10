@@ -1,3 +1,6 @@
+## sj使用处
+两个qq，google邮箱
+
 ## qq机器人酷Q 教学
 https://blog.csdn.net/valada/article/details/79909242 \
 https://blog.csdn.net/qq_33591903/article/details/94742200 \
